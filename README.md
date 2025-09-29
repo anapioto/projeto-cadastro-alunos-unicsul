@@ -64,7 +64,4 @@ O projeto foi desenvolvido em um **arquivo único (`SistemaUnicsul.java`)** para
 Desenvolvido por:
 
 * **Ana Pioto** - [@anapioto](https://github.com/anapioto/anapioto)
-* **Nome do Colega** - [@CaueLinhares](https://github.com/CaueLinhares)
-
----
-Desenvolvido por **Ana Pioto e Cauê Linhares**.
+* **Cauê Linhares** - [@CaueLinhares](https://github.com/CaueLinhares)
